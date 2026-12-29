@@ -123,7 +123,7 @@ npm run tauri:build
 | 免安装 exe | `target/release/lite-rtmp-streamer.exe` |
 | NSIS 安装包 | `target/release/bundle/nsis/Lite RTMP Streamer_0.1.0_x64-setup.exe` |
 
-> 只想用引擎：`cargo build -p lite-core`，`lite-core` 是不依赖 Tauri 的纯 Rust 库。
+> `cargo build -p lite-core`，`lite-core` 是不依赖 Tauri 的纯 Rust 库。
 
 ---
 
