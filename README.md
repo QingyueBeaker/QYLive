@@ -4,7 +4,7 @@
 
 **极简 · 低耗 · 可开源的 Windows 屏幕直播推流工具**
 
-游戏几乎不掉帧 · 预览按需开关 · 采集自动降级 · 直播绝不中断 · 不依赖 FFmpeg
+游戏几乎不掉帧 · 预览按需开关 · 采集自动降级 · 直播不断 · 不依赖 FFmpeg
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-lightgrey)
@@ -39,7 +39,7 @@
 
 一个**通用 RTMP 推流工具**，用来替代体积庞大、常驻预览、渲染链路冗长的官方直播客户端。
 
-它只做四件事，并且把每一件做到极致：
+它只做四件事：
 
 | 目标 | 实现方式 |
 | --- | --- |
